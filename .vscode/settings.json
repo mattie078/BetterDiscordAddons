@@ -1,0 +1,11 @@
+{
+    // Run tasks on file save using the "emeraldwalk.runonsave" extension
+    "emeraldwalk.runonsave": {
+        "commands": [
+            {
+                "match": ".*\\.plugin\\.js$",
+                "cmd": "copy ${file} %appdata%\\BetterDiscord\\plugins\\"
+            }
+        ]
+    }
+}
